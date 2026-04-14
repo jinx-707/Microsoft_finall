@@ -9,7 +9,7 @@ from app.sos.routes import router as sos_router
 from app.alerts.routes import router as alerts_router
 from app.admin.routes import router as admin_router
 from app.messages.routes import router as messages_router
-
+from app.ai.roboflow_api import router as roboflow_router
 
 # Create FastAPI application
 app = FastAPI(
@@ -82,6 +82,7 @@ app.include_router(sos_router)
 app.include_router(alerts_router)
 app.include_router(admin_router)
 app.include_router(messages_router)
+app.include_router(roboflow_router)
 
 
 # Root endpoint

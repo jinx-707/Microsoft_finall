@@ -1,3 +1,4 @@
+# Android / IntelliJ
 *.iml
 .gradle
 /local.properties
@@ -7,10 +8,24 @@
 /.idea/workspace.xml
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
+
+# OS
 .DS_Store
+
+# Build
 /build
 /captures
 .externalNativeBuild
 .cxx
-local.properties
+
+# Node
 node_modules/
+
+# Python (IMPORTANT)
+__pycache__/
+*.pyc
+venv/
+
+# ENV (VERY IMPORTANT)
+.env
+.env.*
